@@ -5,8 +5,11 @@
 `vim .bashrc`
 
 adicionar linha:
+
 > alias phpcs="php ~/PHP_CodeSniffer/scripts/phpcs"
+
 adicionar linha:
+
 > export phpcs
 
 `. .bashrc`
