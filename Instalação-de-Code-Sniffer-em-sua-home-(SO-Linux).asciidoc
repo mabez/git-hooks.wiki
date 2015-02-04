@@ -8,11 +8,14 @@ $`git clone git://github.com/squizlabs/PHP_CodeSniffer.git`
 
 Ou faça o http://download.pear.php.net/package/PHP_CodeSniffer-2.2.0.tgz[Download], extraia o pacote e renomeia a pasta contida para PHP_CodeSniffer
 
+Adicione o phpcs à pasta bin local de sua home:
 
-Adicione o um alias a sua linha de comando
+$ `mkdir bin`
 
-$`cat "alias phpcs='php ~/PHP_CodeSniffer/scripts/phpcs'" >> .bashrc`
+$ `mv PHP_CodeSniffer bin/`
 
-$`cat "export phpcs" >> .bashrc`
+$`echo 'php ./PHP_CodeSniffer/scripts/phpcs $@' >> bin/phpcs`
+
+$`cat "PATH=$PATH:~/bin" >> .bashrc`
 
 $`. .bashrc`
