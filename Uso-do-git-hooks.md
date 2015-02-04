@@ -1,0 +1,1 @@
+[Instale o Code Sniffer em sua home](https://github.com/mabez/git-hooks/wiki/Instala%C3%A7%C3%A3o-de-Code-Sniffer-em-sua-home-%28SO-Linux%29)
