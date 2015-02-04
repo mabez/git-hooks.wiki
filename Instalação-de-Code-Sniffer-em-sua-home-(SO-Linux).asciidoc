@@ -12,5 +12,7 @@ Ou faça o http://download.pear.php.net/package/PHP_CodeSniffer-2.2.0.tgz[Downlo
 Adicione o um alias a sua linha de comando
 
 $`cat "alias phpcs='php ~/PHP_CodeSniffer/scripts/phpcs'" >> .bashrc`
+
 $`cat "export phpcs" >> .bashrc`
+
 $`. .bashrc`
