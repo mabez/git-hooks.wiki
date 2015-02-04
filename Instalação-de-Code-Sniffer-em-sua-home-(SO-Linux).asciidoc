@@ -1,6 +1,7 @@
 $`cd ~`
 
 $`git clone git://github.com/squizlabs/PHP_CodeSniffer.git`
+Ou faça o http://download.pear.php.net/package/PHP_CodeSniffer-2.2.0.tgz[Download], extraia o pacote e renomeia a pasta contida para PHP_CodeSniffer
 
 $`vim .bashrc`
 
