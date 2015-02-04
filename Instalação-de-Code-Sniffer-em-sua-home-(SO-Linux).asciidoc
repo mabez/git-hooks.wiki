@@ -1,10 +1,10 @@
 Entre na pasta home
 
-$`cd ~`
+$ `cd ~`
 
 Clone o repositorio do CodeSniffer
 
-$`git clone git://github.com/squizlabs/PHP_CodeSniffer.git`
+$ `git clone git://github.com/squizlabs/PHP_CodeSniffer.git`
 
 Ou faça o http://download.pear.php.net/package/PHP_CodeSniffer-2.2.0.tgz[Download], extraia o pacote e renomeia a pasta contida para PHP_CodeSniffer
 
@@ -14,8 +14,12 @@ $ `mkdir bin`
 
 $ `mv PHP_CodeSniffer bin/`
 
-$`echo 'php ./PHP_CodeSniffer/scripts/phpcs $@' >> bin/phpcs`
+$ `chmod 755 bin/PHP_CodeSniffer/scripts/phpcs`
 
-$`cat "PATH=$PATH:~/bin" >> .bashrc`
+$ `echo 'php ./PHP_CodeSniffer/scripts/phpcs $@' >> bin/phpcs`
 
-$`. .bashrc`
+$ `chmod 755 bin/phpcs`
+
+$ `cat "PATH=$PATH:~/bin" >> .bashrc`
+
+$ `. .bashrc`
