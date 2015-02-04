@@ -16,7 +16,7 @@ $ `mv PHP_CodeSniffer bin/`
 
 $ `chmod 755 bin/PHP_CodeSniffer/scripts/phpcs`
 
-$ `echo 'php ./PHP_CodeSniffer/scripts/phpcs $@' >> bin/phpcs`
+$ `echo 'php ~/bin/PHP_CodeSniffer/scripts/phpcs $@' >> bin/phpcs`
 
 $ `chmod 755 bin/phpcs`
 
